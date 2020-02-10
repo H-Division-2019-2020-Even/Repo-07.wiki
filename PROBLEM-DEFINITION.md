@@ -10,6 +10,8 @@ Diminshing skilled labour for rolling sweets the roshogulla dough balls has crea
 | --- | --- | --- |
 | Machine should be fixed or portable? | The machine  should be portable | Objective  |
 | --- | --- | --- |
+| Should be machine be user friendly? | Yes | Objective |
+| --- | --- | --- |
 | What should be the maximum weight of machine? | The machine should be light weight | Constraint |
 | --- | --- | --- |
 | What should be the size of machine? | Size is 2x4ft | Constraint  |
@@ -17,8 +19,6 @@ Diminshing skilled labour for rolling sweets the roshogulla dough balls has crea
 | How many dough balls should roll per minute? | At least 3 per minute | constraint |
 | --- | --- | --- |
 | What should be the size of dough balls? | Based on user | Constraint  |
-| --- | --- | --- |
-| Should be machine be user friendly? | Yes | Objective |
 | --- | --- | --- |
 | What other features are expected?| It should accepting the ingredients, cutting and rolling the balls as well as collecting the dough balls* Should sense the number of dough balls | Functions |
 | --- | --- | --- |
