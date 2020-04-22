@@ -22,3 +22,12 @@
 
 # Holder Leg
 ### ![](https://github.com/H-Division-2019-2020-Even/Repo-07/blob/master/Holder%20Leg.png)
+
+# Pinion
+![](https://github.com/H-Division-2019-2020-Even/Repo-07/blob/master/Pinion.png) 
+
+# Rack
+# ![](https://github.com/H-Division-2019-2020-Even/Repo-07/blob/master/Rack.png)
+
+# Conveyor Belt
+![](https://github.com/H-Division-2019-2020-Even/Repo-07/blob/master/Conveyor%20Belt.png)
